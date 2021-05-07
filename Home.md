@@ -2,7 +2,7 @@
 
 En un comienzo se inicializó la formula Θ(t) = -1 - 0.6t - 0.25t², con t = 0 en la función de Start, ya que en Unity esta función se inicializa en cuanto se crea el objeto con el script, por lo tanto se inicializan los valores necesarios de posición, velocidad, y aceleración como se muestra a continuación.
 
-1
+![](https://github.com/FranciscoValdes-UABC/Practica3_MovimientoRotacional/blob/d03a1c8005cc9ae9df65f524827c550ce7888375/Wiki/Practica3-1.png)
 
 Para lograr aplicar el movimiento en forma de rotación se optó por utilizar coordenadas polares al momento de asignar valores y utilizar formulas, sin embargo al momento de asignarle la nueva posición al objeto se realizó una transformación a coordenadas cartesianas, ya que Unity se mueve a partir de estas.
 Se utilizó un tipo de variable "Vector3" debido a que la posición en Unity la utiliza, sin embargo en coordenadas polares se utilza "r" siendo el radio, debido al ejercicio este radio puede ser cualquier valor mayor a 0, por lo tanto se optó por utilizar un radio de 5. En la siguiente imagen se mostrará la transformación realizada a coordenadas cartesianas y su asignación al objeto.
