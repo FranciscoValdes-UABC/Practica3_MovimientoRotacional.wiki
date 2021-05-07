@@ -16,4 +16,4 @@ Para calcular los valores dentro del juego se utilizaron las formulas de velocid
 Y como pasó final, se agregó la función de Unity Input.GetMouseButtonDown(0) que permite verificar cuando el usuario dio clic izquierdo, a partir de que se presionó el movimiento comienza a mostrarse en pantalla.
 A continuación se dejará el enlace a un video de demostración.
 
-[https://github.com/FranciscoValdes-UABC/Practica3_MovimientoRotacional/blob/d03a1c8005cc9ae9df65f524827c550ce7888375/Wiki/2021-05-07%2015-55-28.mp4](Video)
+[Video](https://github.com/FranciscoValdes-UABC/Practica3_MovimientoRotacional/blob/d03a1c8005cc9ae9df65f524827c550ce7888375/Wiki/2021-05-07%2015-55-28.mp4)
